@@ -50,3 +50,7 @@ Repeat with `--seed 1` and `--seed 2` before aggregating. See `experiments/READM
 - CTGAN training is not bit-reproducible: refitting with the same seed gives a different table and values that differ in the second decimal. The paper pools all fits of a cell and states how many there are.
 - Splits are train 50% / reference 20% / validation 15% / test 15%, stratified by label.
 - Cached release tables (`*.parquet`) and model weights are not tracked; the JSON and `.npz` results are.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The PaySim and IEEE-CIS datasets are not included and keep their own terms.
