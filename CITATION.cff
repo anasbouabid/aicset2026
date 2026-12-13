@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "Asymmetric-Utility Synthetic Fraud Data: experiments"
+type: software
+authors:
+  - family-names: Bouabid
+    given-names: Anas
+    affiliation: "Institut National des Postes et Télécommunications (INPT), EM2TI, Rabat, Morocco"
+    website: "https://www.anasbouabid.com"
+  - family-names: Barka
+    given-names: Hafid
+    affiliation: "Institut National des Postes et Télécommunications (INPT), EM2TI, Rabat, Morocco"
+repository-code: "https://github.com/anasbouabid/aicset2026"
+url: "https://www.anasbouabid.com/#research"
+license: MIT
+keywords:
+  - fraud detection
+  - synthetic data
+  - CTGAN
+  - privacy
+  - adversarial evasion
+  - explainable AI
+preferred-citation:
+  type: conference-paper
+  title: "Asymmetric-Utility Synthetic Fraud Data: Prevalence Control Does Not Isolate Adversarial Utility"
+  authors:
+    - family-names: Bouabid
+      given-names: Anas
+      affiliation: "Institut National des Postes et Télécommunications (INPT), EM2TI, Rabat, Morocco"
+    - family-names: Barka
+      given-names: Hafid
+      affiliation: "Institut National des Postes et Télécommunications (INPT), EM2TI, Rabat, Morocco"
+  collection-title: "Proceedings of the 2nd International Conference on Artificial Intelligence and Cognitive Science for Emerging Technologies (AICSET 2026)"
+  conference:
+    name: "2nd International Conference on Artificial Intelligence and Cognitive Science for Emerging Technologies (AICSET 2026)"
+    city: Settat
+    country: MA
+    date-start: 2026-12-04
+    date-end: 2026-12-05
+  year: 2026
+  # Add once published:
+  # doi: "10.xxxx/xxxxx"
+  # publisher:
+  #   name: "..."
